@@ -21,7 +21,7 @@ def test_valid_conversion(monkeypatch):
         "original_amount": 250,
     })
 
-    assert result["converted_amount"] == 90.00
+    assert result["converted_amount"] == 225.00
     assert result["exchange_rate"] == 0.9
     assert result["rate_date"] == "2026-11-16"
 
